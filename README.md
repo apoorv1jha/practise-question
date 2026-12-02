@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/apoorv1jha/practise-question/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/apoorv1jha/practise-question/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/apoorv1jha/practise-question/tree/master/0204-count-primes) |
+| [0263-ugly-number](https://github.com/apoorv1jha/practise-question/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/apoorv1jha/practise-question/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/apoorv1jha/practise-question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/apoorv1jha/practise-question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
